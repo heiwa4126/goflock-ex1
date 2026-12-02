@@ -1,7 +1,7 @@
 module github.com/heiwa4126/goflock-ex1
 
-go 1.25.9
+go 1.26.0
 
-require github.com/gofrs/flock v0.13.1
+require github.com/gofrs/flock v0.13.2
 
-require golang.org/x/sys v0.47.0 // indirect
+require golang.org/x/sys v0.49.0 // indirect
